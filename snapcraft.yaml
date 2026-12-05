@@ -10,8 +10,9 @@ parts:
   switchlog:
     plugin: python
     source: .
+    build-environment:
+      - PYTHONPATH: ""
     stage-packages: [python3-venv, python3-tk]
-
 apps:
   switchlog:
     command: bin/switchlog
